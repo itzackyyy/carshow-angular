@@ -1,0 +1,9 @@
+
+
+.titulo-principal {
+    font-size: 90px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 110px;
+}

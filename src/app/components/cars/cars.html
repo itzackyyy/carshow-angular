@@ -1,0 +1,6 @@
+<main class="contenido-principal">
+        <!--aqui iteramos los items dentro de "qwe" y sus items son los objetos guardados con push desde app.ts mediante el metodo "asad"-->
+        @for (i of qwe; track $index) {
+            <img class="imagenes-autos" [src]="i" aria-hidden="true" alt="logo">
+        }
+    </main>

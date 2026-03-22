@@ -1,0 +1,6 @@
+/* Centrar objetos uwu */
+
+.nombre-marca {
+    display: flex;
+    justify-content: center;
+}
